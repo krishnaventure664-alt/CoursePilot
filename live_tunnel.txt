@@ -1,1 +1,1 @@
-https://realize-catalogs-amendment-win.trycloudflare.com
+https://api.trycloudflare.com
